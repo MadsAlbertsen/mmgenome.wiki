@@ -1,4 +1,4 @@
-### Most likely linux environment
+### Linux environment
 
 ___
 * Perform co-assembly of all samples
