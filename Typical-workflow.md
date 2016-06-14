@@ -1,5 +1,6 @@
 ### Linux environment
-
+___
+Input: x* sequencing read pairs
 ___
 * Perform co-assembly of all samples
   * Clean up the generated fasta file so that headers only have the contig number e.g. ">1" for contig number 1
@@ -13,7 +14,10 @@ ___
 ___
 
 ### Run in R
+___
+Input: 1* assembly.fa, x* coverage files, 1* essential.txt, 1* tax.txt
 
+16S.csv, 23S.csv, paired-end network(s)  **(optional)** 
 ___
 * Prepare a "Load_data.rmd" by updating with relevant file names and column names for "contig_ID" and "average_coverage"
 * Begin developing your "Genome_extraction.rmd" for reproducible genome extraction
