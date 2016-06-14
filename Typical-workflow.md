@@ -1,0 +1,13 @@
+### Most likely linuc environment
+* Perform co-assembly of all samples
+  * Clean up the generated fasta file so that headers only have the contig number e.g. ">1" for contig number 1
+* Map reads from each sample to the assembly.fa
+  * Generate a file with two columns: "contig_ID" and "average_coverage"
+* Extract 16S amd 23S rRNA genes by running shell script "rRNA.sh" (optional)
+  * Classify the fasta files using [Silva](http://www.arb-silva.de/aligner/)
+  * Download the generated files as ".csv" and rename to 16S.csv and 23s.csv
+* Generate remaining data by running shell script "data.generation.2.1.0.sh"
+___
+### Run in R
+* Prepare a "Load_data.rmd" by updating with relevant file names and column names for "contig_ID" and "average_coverage"
+* Begin developing your "Genome_extraction.rmd" for reproducible genome extraction
