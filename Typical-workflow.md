@@ -1,4 +1,6 @@
 ### Most likely linux environment
+
+___
 * Perform co-assembly of all samples
   * Clean up the generated fasta file so that headers only have the contig number e.g. ">1" for contig number 1
 * Map reads from each sample to the assembly.fa
@@ -11,5 +13,9 @@
 ___
 
 ### Run in R
+
+___
 * Prepare a "Load_data.rmd" by updating with relevant file names and column names for "contig_ID" and "average_coverage"
 * Begin developing your "Genome_extraction.rmd" for reproducible genome extraction
+
+___
