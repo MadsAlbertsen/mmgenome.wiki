@@ -9,7 +9,7 @@ ___
   * Export create a .sam file for generating network files **(optional)**
 * Extract 16S and 23S rRNA genes by running shell script "rRNA.sh" ([Get SSU database here](https://dl.dropboxusercontent.com/u/2964658/gg_90.fasta)) **(optional)**
   * Classify the fasta files using [Silva aligner](http://www.arb-silva.de/aligner/)
-  * Download the generated files as ".csv" and rename to 16S.csv and 23s.csv
+  * Download the generated files as ".csv" and rename to 16S.csv and 23S.csv
 * Generate remaining data by running shell script "data.generation.2.1.0.sh" **(optional)**
 
 ___
