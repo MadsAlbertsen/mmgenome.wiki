@@ -16,7 +16,7 @@ ___
 
 ### Extract genome bins (Run in R)
 ___
-Input(s): 1* assembly.fa, x* coverage files, 1* essential.txt **(optional)**, 1* tax.txt **(optional)**
+Input(s): 1* assembly.fasta, x* coverage files, 1* essential.txt **(optional)**, 1* tax.txt **(optional)**
 
 16S.csv **(optional)** , 23S.csv **(optional)** , paired-end network(s)  **(optional)** 
 ___
