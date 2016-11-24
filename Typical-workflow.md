@@ -10,13 +10,13 @@ ___
 * Extract 16S amd 23S rRNA genes by running shell script "rRNA.sh" ([Get SSU database here](https://dl.dropboxusercontent.com/u/2964658/gg_90.fasta)) **(optional)**
   * Classify the fasta files using [Silva](http://www.arb-silva.de/aligner/)
   * Download the generated files as ".csv" and rename to 16S.csv and 23s.csv
-* Generate remaining data by running shell script "data.generation.2.1.0.sh"
+* Generate remaining data by running shell script "data.generation.2.1.0.sh" **(optional)**
 
 ___
 
 ### Extract genome bins (Run in R)
 ___
-Input(s): 1* assembly.fa, x* coverage files, 1* essential.txt, 1* tax.txt
+Input(s): 1* assembly.fa, x* coverage files, 1* essential.txt **(optional)**, 1* tax.txt **(optional)**
 
 16S.csv **(optional)** , 23S.csv **(optional)** , paired-end network(s)  **(optional)** 
 ___
